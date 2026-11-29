@@ -39,11 +39,21 @@ class BannerAd(models.Model):
     )
 
     PLACEMENT_CHOICES = (
+        ('header-ear', 'Desktop Ear Panel (Header - 750x85)'),
         ('top-leaderboard', 'Top Leaderboard (Header - 970x90 / 728x90)'),
-        ('billboard-mid', 'Billboard Mid (Between sections - 970x250)'),
-        ('sidebar', 'Sidebar MREC (300x250 / 336x280)'),
-        ('in-article', 'In-Article Banner (728x90 / 300x250)'),
-        ('bottom-strip', 'Bottom Strip (Footer area - 970x90 / 728x90)'),
+        ('billboard-mid', 'Billboard 1 / Mid (1200x120)'),
+        ('home-mid-2', 'Homepage Ad 2 (1200x120)'),
+        ('home-mid-3', 'Homepage Ad 3 Large (1250x150)'),
+        ('bottom-strip', 'Billboard 4 / Bottom Strip (1200x120)'),
+        ('sidebar', 'Sidebar / Hero Square (300x250 / 400x400)'),
+        ('article-top', 'Article Top Banner (1200x120)'),
+        ('article-below-summary', 'Article Below Summary (880x72)'),
+        ('in-article', 'In-Article Ad 1 (900x100)'),
+        ('in-article-2', 'In-Article Ad 2 (900x100)'),
+        ('in-article-3', 'In-Article Ad 3 (900x100)'),
+        ('article-sidebar-1', 'Article Sidebar Ad 1 (320x220)'),
+        ('article-sidebar-2', 'Article Sidebar Ad 2 (320x220)'),
+        ('article-sidebar-3', 'Article Sidebar Ad 3 (320x220)'),
         ('popup-roadblock', 'Popup Roadblock Splash'),
     )
 
